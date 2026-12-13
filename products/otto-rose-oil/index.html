@@ -1,0 +1,1821 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OTTO ROSE</title>
+<link rel="icon" type="image/png" href="/yamamoto-perfumery-review/img/sun-favicon.png">
+
+
+
+
+
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&amp;family=Shippori+Mincho:wght@400;500;600&amp;family=Zen+Kaku+Gothic+New:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="/yamamoto-perfumery-review/sun-engine/assets/css/yamamoto-perfumery.css">
+<link rel="stylesheet" href="/yamamoto-perfumery-review/sun-engine/assets/css/yamamoto-products.css">
+<script src="/yamamoto-perfumery-review/sun-engine/assets/js/yamamoto-perfumery.js" defer=""></script>
+
+<style id="sun-runtime-components">
+/*
+ * UI shared by every full-page template.
+ * Keep this file independent from theme typography so specialized templates can
+ * opt into functional components without inheriting the default layout skin.
+ */
+.sun-article-section {
+  width: min(1180px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: clamp(32px, 3vw, 44px) 0 clamp(64px, 8vw, 104px);
+}
+.sun-article-back {
+  display: inline-flex;
+  margin-bottom: 32px;
+  color: var(--text-sub, #596273);
+  font: 600 14px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+  text-decoration: none;
+}
+.sun-article-layout {
+  display: block;
+}
+.sun-article-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 10px;
+  margin: 0 0 24px;
+  color: var(--text-sub, #596273);
+  font: 600 12px/1.7 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+}
+.sun-article-breadcrumb a { color: inherit; text-decoration: none; }
+.sun-article-breadcrumb a:hover { color: var(--primary, #1b3a8c); }
+.sun-article-breadcrumb span[aria-current="page"] { color: var(--text, #252a32); }
+.sun-article-main { width: min(1040px, 100%); min-width: 0; margin: 0 auto; }
+.sun-article-meta {
+  margin-bottom: 14px;
+  color: var(--text-sub, #596273);
+  font-size: 13px;
+}
+.sun-article-category {
+  display: inline-flex;
+  margin-left: 10px;
+  padding: 4px 10px;
+  border: 1px solid var(--category-color, #596273);
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--category-color, #596273) 12%, transparent);
+  color: var(--category-color, #596273);
+  font: 700 12px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+}
+.sun-article-title {
+  margin: 0 0 30px;
+  color: var(--text, #17191d);
+  font-size: clamp(22px, 2vw, 28px);
+  line-height: 1.45;
+  letter-spacing: 0;
+  overflow-wrap: anywhere;
+}
+.sun-article-image {
+  display: block;
+  width: min(800px, 100%);
+  max-height: 460px;
+  margin: 0 auto 30px;
+  object-fit: contain;
+  object-position: center;
+}
+main [class*="thumb"] img:is(.sun-fallback-logo, .is-fallback-logo),
+main [class*="image"] img:is(.sun-fallback-logo, .is-fallback-logo),
+main [class*="img"] img:is(.sun-fallback-logo, .is-fallback-logo),
+#app-main [class*="thumb"] img:is(.sun-fallback-logo, .is-fallback-logo),
+#app-main [class*="image"] img:is(.sun-fallback-logo, .is-fallback-logo),
+#app-main [class*="img"] img:is(.sun-fallback-logo, .is-fallback-logo) {
+  padding: 10% !important;
+  background: #eef1f5 !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  transform: none !important;
+}
+main img:is(.sun-fallback-logo, .is-fallback-logo).sun-logo-light,
+#app-main img:is(.sun-fallback-logo, .is-fallback-logo).sun-logo-light {
+  background: #172033 !important;
+}
+main img:is(.sun-fallback-logo, .is-fallback-logo).sun-logo-dark,
+#app-main img:is(.sun-fallback-logo, .is-fallback-logo).sun-logo-dark {
+  background: #fff !important;
+}
+.sun-article-body {
+  color: var(--text, #252a32);
+  font-size: 15px;
+  line-height: 1.72;
+}
+.sun-article-gallery { width:min(920px,100%); display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin:0 auto 34px; }
+.sun-article-gallery figure { margin:0; overflow:hidden; background:#f2f4f3; border-radius:6px; }
+.sun-article-gallery img { display:block; width:100%; height:100%; max-height:440px; object-fit:contain; }
+@media (max-width:680px){ .sun-article-gallery { grid-template-columns:1fr; gap:14px; } }
+.sun-article-body p,
+.sun-article-body li { color: inherit; opacity: 1; }
+.sun-article-body p { margin: .6em 0; }
+.sun-article-body p:first-child { margin-top: 0; }
+.sun-article-body p:last-child { margin-bottom: 0; }
+.sun-article-body h2,
+.sun-article-body h3 { color: var(--text, #17191d); }
+.sun-article-sidebar {
+  position: sticky;
+  top: 96px;
+  display: grid;
+  gap: 34px;
+  padding-left: 24px;
+  border-left: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+.sun-article-sidebar h2 {
+  margin: 0 0 14px;
+  color: var(--text, #17191d);
+  font-size: 15px;
+}
+.sun-article-sidebar nav { display: grid; gap: 8px; }
+.sun-article-sidebar a {
+  color: var(--text-sub, #596273);
+  font-size: 14px;
+  text-decoration: none;
+}
+.sun-article-sidebar a:hover { color: var(--primary, #1b3a8c); }
+.sun-article-taxonomy {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 5vw, 64px);
+  margin-top: 64px;
+  padding: 28px 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+  border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+.sun-article-taxonomy h2 { margin: 0 0 14px; color: var(--text, #17191d); font-size: 14px; }
+.sun-article-taxonomy nav { display: flex; flex-wrap: wrap; gap: 8px 12px; }
+.sun-article-taxonomy a { padding: 7px 11px; border: 1px solid color-mix(in srgb, currentColor 20%, transparent); color: var(--text-sub, #596273); font: 600 13px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif; text-decoration: none; }
+.sun-article-taxonomy a:hover { border-color: var(--accent, #a98217); color: var(--text, #17191d); }
+.sun-article-pager {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  gap: 18px;
+  margin-top: 64px;
+  padding-top: 28px;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+.sun-article-pager a {
+  display: grid;
+  gap: 6px;
+  color: var(--text, #252a32);
+  text-decoration: none;
+}
+.sun-article-pager__next { text-align: right; }
+.sun-article-pager__back { align-self: center; min-height: 44px; padding: 0 18px; border: 1px solid currentColor; place-items: center; font: 700 13px/1 -apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans JP",sans-serif; white-space: nowrap; }
+.sun-article-pager span { color: var(--text-sub, #596273); font-size: 12px; }
+.sun-article-pager strong { font-size: 14px; line-height: 1.5; }
+.sun-footer-utility {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px 22px;
+  margin-top: 24px;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.sun-footer-utility a { color: inherit !important; opacity: .9 !important; text-decoration: none; }
+.sun-footer-utility a:hover { opacity: 1 !important; text-decoration: underline; }
+footer .sun-footer-readable {
+  color: var(--sun-footer-readable-color) !important;
+  opacity: .9 !important;
+}
+[class*="faq"] [class*="answer"],
+[class*="faq"] [class*="body"],
+[class*="accordion"] [class*="answer"] {
+  color: var(--text, #252a32) !important;
+  opacity: 1 !important;
+}
+.sun-back-to-top {
+  position: fixed;
+  right: clamp(16px, 3vw, 40px);
+  bottom: clamp(16px, 3vw, 36px);
+  z-index: 80;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid color-mix(in srgb, var(--primary, #1b3a8c) 75%, #fff);
+  border-radius: 50%;
+  background: var(--primary, #1b3a8c);
+  color: #fff;
+  font: 700 22px/1 sans-serif;
+  box-shadow: 0 8px 24px rgba(0,0,0,.18);
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity .2s, transform .2s, background .2s;
+}
+.sun-back-to-top.is-visible { opacity: 1; pointer-events: auto; transform: translateY(0); }
+.sun-back-to-top:hover { background: var(--accent, #d29f2e); }
+.sun-back-to-top:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent, #d29f2e) 55%, #fff);
+  outline-offset: 3px;
+}
+.sun-field-status {
+  display: inline-flex;
+  margin-left: 8px;
+  padding: 2px 6px;
+  border-radius: 2px;
+  font: 700 10px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+  letter-spacing: 0;
+  vertical-align: middle;
+}
+.sun-field-status.is-required { background: #b42318; color: #fff; }
+.sun-field-status.is-optional { background: #e7e9ed; color: #3d4654; }
+.sun-access-row-action,
+.sun-access-row-add {
+  min-height: 34px;
+  padding: 0 11px;
+  border: 1px solid var(--accent, #a98217);
+  background: transparent;
+  color: var(--accent, #a98217);
+  font: 700 12px/1 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+  cursor: pointer;
+}
+.sun-access-row-action { justify-self: end; }
+.sun-access-row-add { margin-top: 16px; }
+.info-row:has(.sun-access-row-action) { grid-template-columns: minmax(80px, 110px) minmax(0, 1fr) auto !important; }
+.sun-form-privacy {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 28px 0 0;
+  color: inherit;
+  font: 500 13px/1.8 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+}
+.sun-form-privacy input { width: 18px; height: 18px; flex: 0 0 auto; margin-top: 3px; accent-color: var(--accent, #d29f2e); }
+.sun-form-privacy a { color: inherit; font-weight: 700; text-decoration: underline; }
+.sun-form-privacy strong { margin-left: 6px; color: #ff8178; font-size: 11px; }
+.sun-authored-consent {
+  position: static !important;
+  display: flex !important;
+  align-items: flex-start;
+  gap: 12px;
+  width: 100%;
+  min-height: 44px;
+  padding: 12px 0;
+  color: inherit;
+  cursor: pointer;
+  font: 500 14px/1.8 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+}
+.sun-authored-consent .sun-consent-checkbox {
+  position: static !important;
+  flex: 0 0 auto;
+  width: 20px !important;
+  height: 20px !important;
+  min-width: 20px;
+  margin: 3px 0 0 !important;
+  padding: 0 !important;
+  border: 1px solid currentColor;
+  border-radius: 2px;
+  background: #fff;
+  box-shadow: none !important;
+  appearance: auto !important;
+  -webkit-appearance: checkbox !important;
+  accent-color: var(--accent, var(--primary, #1b3a8c));
+  cursor: pointer;
+}
+.sun-authored-consent .sun-consent-checkbox:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent, var(--primary, #1b3a8c)) 45%, #fff);
+  outline-offset: 3px;
+}
+.sun-authored-consent .sun-consent-label {
+  position: static !important;
+  padding: 0 !important;
+  background: transparent !important;
+  color: inherit !important;
+  pointer-events: auto !important;
+  font: inherit !important;
+}
+.sun-consent-required {
+  display: inline-flex;
+  margin-left: 8px;
+  padding: 3px 7px;
+  border-radius: 2px;
+  background: #b42318;
+  color: #fff;
+  font: 700 10px/1.3 -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+  vertical-align: middle;
+}
+body.sun-modal-open { overflow: hidden; }
+.sun-form-confirm {
+  position: fixed;
+  inset: 0;
+  z-index: 99999;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: rgba(0,0,0,.62);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans JP", sans-serif;
+}
+.sun-form-confirm__card {
+  width: min(560px, 100%);
+  max-height: min(760px, calc(100vh - 48px));
+  overflow: auto;
+  padding: clamp(22px, 4vw, 32px);
+  border-radius: 6px;
+  background: #fff;
+  color: #20242b;
+  font-size: 13px;
+  line-height: 1.65;
+  box-shadow: 0 24px 70px rgba(0,0,0,.3);
+}
+.sun-form-confirm__card h2 { margin: 0 0 20px; color: #17191d; font-size: 20px; line-height: 1.5; letter-spacing: 0; }
+.sun-form-confirm__list { display: grid; grid-template-columns: minmax(110px, 160px) 1fr; margin: 0; border-top: 1px solid #d9dde3; }
+.sun-form-confirm__list dt,
+.sun-form-confirm__list dd { margin: 0; padding: 10px 12px; border-bottom: 1px solid #d9dde3; font-size: 13px; line-height: 1.65; overflow-wrap: anywhere; }
+.sun-form-confirm__list dt { background: #f5f6f8; font-weight: 700; }
+.sun-form-confirm__actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 28px; }
+.sun-form-confirm__actions button { min-height: 44px; padding: 0 22px; border-radius: 4px; font: 700 13px/1 sans-serif; cursor: pointer; }
+.sun-form-confirm__revise { border: 1px solid #aeb5c0; background: #fff; color: #303641; }
+.sun-form-confirm__send { border: 1px solid var(--primary, #1b3a8c); background: var(--primary, #1b3a8c); color: #fff; }
+.sun-form-submit-status {
+  margin: 20px 0 0;
+  padding: 14px 16px;
+  border: 1px solid;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.sun-form-submit-status--success { border-color: #87b899; background: #eef8f1; color: #245c35; }
+.sun-form-submit-status--error { border-color: #d8a09b; background: #fff3f2; color: #8b2d25; }
+.sun-product-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr);
+  gap: clamp(36px, 6vw, 76px);
+  align-items: start;
+}
+.sun-product-detail__gallery { min-width: 0; }
+.sun-product-detail__main { position: relative; aspect-ratio: 4/3; overflow: hidden; background: #f1f1f1; }
+.sun-product-detail__main img { width: 100%; height: 100%; object-fit: contain; }
+.sun-product-detail__thumbs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-top: 12px; }
+.sun-product-detail__thumb { aspect-ratio: 4/3; padding: 0; overflow: hidden; border: 2px solid transparent; background: #f1f1f1; cursor: pointer; }
+.sun-product-detail__thumb.is-active { border-color: var(--accent, #d29f2e); }
+.sun-product-detail__thumb img { width: 100%; height: 100%; object-fit: cover; }
+.sun-product-detail__slide { position: absolute; top: 50%; z-index: 2; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid rgba(255,255,255,.75); border-radius: 50%; background: rgba(15,18,22,.72); color: #fff; font: 400 30px/1 sans-serif; cursor: pointer; transform: translateY(-50%); }
+.sun-product-detail__slide--prev { left: 14px; }
+.sun-product-detail__slide--next { right: 14px; }
+.sun-product-detail__counter { position: absolute; right: 14px; bottom: 14px; padding: 5px 9px; background: rgba(15,18,22,.72); color: #fff; font: 700 12px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; }
+.sun-product-detail__summary { min-width: 0; }
+.sun-product-detail__logo { display: block; width: min(280px, 72%); max-height: 100px; margin: 0 0 24px; object-fit: contain; object-position: left center; }
+.sun-product-detail__eyebrow { color: var(--accent, #a98217); font: 700 12px/1.5 sans-serif; letter-spacing: .12em; }
+.sun-product-detail__en { margin: 16px 0 4px; color: var(--accent, #a98217); font: italic 500 20px/1.4 serif; }
+.sun-product-detail__summary h1 { margin: 0 0 24px; color: var(--text, #17191d); font-size: clamp(30px, 4vw, 52px); line-height: 1.35; }
+.sun-product-detail__lead { margin: 0 0 26px; color: var(--text, #252a32); font-size: 17px; font-weight: 700; line-height: 1.9; }
+.sun-product-detail__spec { display: grid; grid-template-columns: 100px 1fr; margin: 0; border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.sun-product-detail__spec dt,
+.sun-product-detail__spec dd { margin: 0; padding: 12px 8px; border-bottom: 1px solid color-mix(in srgb, currentColor 18%, transparent); }
+.sun-product-detail__spec dt { color: var(--text-sub, #596273); font-size: 13px; font-weight: 700; }
+.sun-product-detail__spec dd { color: var(--text, #252a32); font-size: 14px; }
+.sun-product-detail__amenities { display: flex; flex-wrap: wrap; gap: 8px; margin: 24px 0 0; padding: 0; list-style: none; }
+.sun-product-detail__amenities li { padding: 6px 10px; border: 1px solid color-mix(in srgb, currentColor 22%, transparent); color: var(--text, #252a32); font-size: 12px; }
+.sun-product-detail__documents { display: grid; gap: 10px; margin-top: 28px; }
+.sun-product-detail__documents a { display: flex; justify-content: space-between; gap: 12px; padding: 13px 15px; border: 1px solid var(--accent, #a98217); color: var(--text, #252a32); font-size: 13px; font-weight: 700; text-decoration: none; }
+.sun-product-detail__body { grid-column: 1 / -1; width: min(840px, 100%); color: var(--text, #252a32); font-size: 16px; line-height: 2; }
+.sun-service-detail { width: min(1120px, 100%); margin: 0 auto; color: var(--text, #252a32); }
+.sun-service-detail__heading { margin: 0 0 clamp(42px, 6vw, 68px); padding-bottom: 26px; border-bottom: 1px solid color-mix(in srgb, currentColor 15%, transparent); }
+.sun-service-detail__heading p { margin: 0 0 10px; color: var(--primary, #0877bb); font: 800 clamp(24px, 3.2vw, 40px)/1.2 "Inter","Noto Sans JP",sans-serif; letter-spacing: .02em; }
+.sun-service-detail__heading h1 { margin: 0; color: var(--text, #172531); font-size: clamp(24px, 3vw, 36px); line-height: 1.45; }
+.sun-service-detail__layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(36px, 5vw, 60px); align-items: start; }
+.sun-service-detail__layout.is-no-image { grid-template-columns: minmax(0, 860px); }
+.sun-service-detail__visual { position: relative; margin: 0; }
+.sun-service-detail__visual::after { content: ""; position: absolute; inset: 18px -18px -18px 18px; z-index: -1; border-radius: 18px 4px; background: linear-gradient(135deg, var(--primary, #0877bb), var(--accent, #00a2dc)); opacity: .14; }
+.sun-service-detail__visual img { display: block; width: 100%; aspect-ratio: 4/5; object-fit: cover; border-radius: 18px 4px; }
+.sun-service-detail__visual--empty {
+  display: grid;
+  min-height: clamp(280px, 42vw, 520px);
+  place-items: center;
+  border: 1px dashed color-mix(in srgb, var(--primary, #0877bb) 45%, transparent);
+  border-radius: 18px 4px;
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--primary, #0877bb) 8%, transparent), transparent 62%),
+    color-mix(in srgb, currentColor 4%, transparent);
+}
+.sun-service-detail__visual--empty div { display: grid; gap: 8px; text-align: center; }
+.sun-service-detail__visual--empty strong { color: var(--text, #172531); font-size: 18px; line-height: 1.5; }
+.sun-service-detail__visual--empty span { color: var(--text-sub, #596273); font-size: 13px; line-height: 1.6; }
+.sun-service-detail__eyebrow { margin: 0 0 14px; color: var(--primary, #0877bb); font: 800 12px/1.4 "Inter","Noto Sans JP",sans-serif; letter-spacing: .18em; }
+.sun-service-detail__lead { margin: 0 0 18px; color: var(--text, #172531); font-size: clamp(17px, 1.8vw, 21px); line-height: 1.8; font-weight: 700; }
+.sun-service-detail__body { color: var(--text, #435565); font-size: 15px; line-height: 2; }
+.sun-service-detail__body p { margin: 0 0 12px; }
+.sun-service-detail__section { margin-top: 34px; padding-top: 28px; border-top: 1px solid var(--border, #d9e4ea); }
+.sun-service-detail__section h2 { margin: 0 0 16px; color: var(--text, #172531); font-size: 20px; line-height: 1.5; }
+.sun-service-detail__features { display: grid; gap: 16px; margin: 0; padding: 0; list-style: none; }
+.sun-service-detail__features li { position: relative; display: grid; gap: 5px; padding-left: 24px; }
+.sun-service-detail__features li::before { content: ""; position: absolute; left: 0; top: .72em; width: 9px; height: 5px; border-left: 2px solid var(--accent, #00a2dc); border-bottom: 2px solid var(--accent, #00a2dc); transform: rotate(-45deg); }
+.sun-service-detail__features strong { color: var(--text, #172531); font-size: 14px; }
+.sun-service-detail__features span { color: var(--text-sub, #596273); font-size: 14px; line-height: 1.8; }
+.sun-service-detail__process { display: grid; }
+.sun-service-detail__step { display: grid; grid-template-columns: 42px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px dashed var(--border, #d9e4ea); }
+.sun-service-detail__step > strong { color: var(--primary, #0877bb); font: 800 13px/1.8 "Inter",sans-serif; }
+.sun-service-detail__step h3 { margin: 0 0 3px; color: var(--text, #172531); font-size: 14px; line-height: 1.7; }
+.sun-service-detail__step p { margin: 0; color: var(--text-sub, #596273); font-size: 14px; line-height: 1.8; }
+.sun-service-detail__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 38px; }
+.sun-service-detail__actions a { display: inline-flex; min-height: 52px; align-items: center; justify-content: center; padding: 12px 22px; border: 1px solid var(--primary, #0877bb); border-radius: 999px; color: var(--primary, #0877bb); font-size: 13px; font-weight: 800; text-decoration: none; }
+.sun-service-detail__actions a.is-primary { border-color: transparent; background: linear-gradient(100deg, var(--primary, #0877bb), var(--accent, #00a2dc)); color: #fff; box-shadow: 0 14px 30px rgba(0,124,210,.2); }
+.sun-service-detail__actions a:hover { transform: translateY(-2px); }
+.sun-interview-detail { width: min(1120px, 100%); margin: 0 auto; color: var(--text, #252a32); }
+.sun-interview-detail__hero {
+  display: grid;
+  grid-template-columns: minmax(240px, 380px) minmax(0, 1fr);
+  gap: clamp(34px, 6vw, 76px);
+  align-items: center;
+  margin-bottom: clamp(56px, 8vw, 96px);
+}
+.sun-interview-detail__portrait { width: 100%; max-width: 380px; aspect-ratio: 4 / 5; overflow: hidden; background: #eef0f3; }
+.sun-interview-detail__portrait .sun-article-image { width: 100%; height: 100%; max-height: none; margin: 0; border-radius: 0; object-fit: cover; object-position: center top; }
+.sun-interview-detail__label { margin: 0 0 18px; color: var(--accent, #a98217); font: 700 12px/1.5 sans-serif; letter-spacing: .2em; }
+.sun-interview-detail__identity h1 { margin: 0 0 16px; font-size: clamp(28px, 3.8vw, 42px); line-height: 1.35; }
+.sun-interview-detail__department { margin: 0 0 6px; font-size: 15px; font-weight: 700; }
+.sun-interview-detail__role,
+.sun-interview-detail__joined { margin: 0 0 5px; color: var(--text-sub, #596273); font-size: 14px; }
+.sun-interview-detail__lead { margin: 28px 0 0; font-size: 18px; font-weight: 700; line-height: 1.8; }
+.sun-interview-detail__career { margin-top: 28px; padding: 18px 20px; border-left: 3px solid var(--accent, #a98217); background: color-mix(in srgb, var(--accent, #a98217) 8%, transparent); }
+.sun-interview-detail__career strong { display: block; margin-bottom: 7px; font-size: 13px; }
+.sun-interview-detail__career p { margin: 0; font-size: 14px; line-height: 1.8; }
+.sun-interview-detail__body { width: min(820px, 100%); margin: 0 auto; font-size: 16px; line-height: 2; }
+.sun-interview-detail__gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; width: min(980px, 100%); margin: 0 auto clamp(48px, 7vw, 80px); }
+.sun-interview-detail__gallery figure { min-height: 0; margin: 0; aspect-ratio: 4/3; overflow: hidden; background: #eef0f3; }
+.sun-interview-detail__gallery img { width: 100%; height: 100%; object-fit: cover; }
+.sun-interview-detail__body h2 { margin: 48px 0 16px; font-size: clamp(20px, 2.4vw, 25px); line-height: 1.55; }
+.sun-interview-detail__body blockquote { margin: 0 0 54px; padding: 24px 28px; border-left: 3px solid var(--accent, #a98217); font-size: clamp(20px, 3vw, 28px); line-height: 1.8; }
+
+/* sun-57: TOPの1200pxグリッド（実コンテント1120px）を下層ページの基準にする。 */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) :is(
+  [class^="scrp-"] .inner,
+  [class^="scjd-"] .inner,
+  [class^="scvd-"] .inner,
+  [class^="cit-"] .inner,
+  [class^="scai-"] .inner,
+  [class^="scsv-"] .inner,
+  .flow-numbered-inner
+) {
+  max-width: 1120px;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .faq-accordion__inner {
+  max-width: 1200px;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) :is(#news-detail-container, #works-detail-container, #services-detail-container, #products-detail-container) {
+  width: min(1200px, 100%);
+  max-width: 1200px !important;
+  padding-left: clamp(20px, 3.125vw, 40px);
+  padding-right: clamp(20px, 3.125vw, 40px);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) :is(.sun-article-main, .sun-service-detail, .sun-interview-detail) {
+  width: min(1120px, 100%);
+  max-width: 1120px;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__visual {
+  position: relative;
+  top: auto;
+}
+
+/* sun-57: トップのFVは透過ヘッダーのまま、ロゴ横の会社名だけスクロール後と同色にする。 */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .header:not(.scrolled) .logo-text {
+  color: var(--primary);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .header:not(.scrolled) .logo-text small {
+  color: var(--gray);
+}
+
+/* ─────────────────────────────────────────────────────────────
+   sun-57 lower pages — Industrial Journey design system
+   TOPの生成り・鋼色・錆色と、搬送経路を思わせる直線的な構成を下層へ展開。
+   ───────────────────────────────────────────────────────────── */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) {
+  --primary: #0b1117;
+  --primary-deep: #070b0f;
+  --accent: #e45532;
+  --accent-light: #ee7657;
+  --highlight: #e45532;
+  --bg: #f7f5ef;
+  --bg-soft: #edf0f1;
+  --bg-light: #edf0f1;
+  --bg-alt: #0b1117;
+  --text: #0b1117;
+  --text-mute: #53626b;
+  --secondary: #53626b;
+  --border: #cbd1d4;
+  --border-strong: #9da8ad;
+  --recruit-bg: #0b1117;
+  --recruit-accent: #e45532;
+  font-family: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+  color: var(--text);
+}
+
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) {
+  background: var(--bg);
+  color: var(--text);
+  overflow: hidden;
+}
+
+/* Page title: a quiet dispatch board instead of the old solid color banner. */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header {
+  min-height: 224px;
+  margin-top: calc(68px + clamp(8px, 1.1vw, 14px));
+  padding: clamp(58px, 6.5vw, 84px) 0 clamp(48px, 5.5vw, 68px) !important;
+  background: var(--text) !important;
+  color: #fff !important;
+  border-top: 1px solid rgba(255,255,255,.08);
+  border-bottom: 0;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: clamp(24px, 6vw, 88px);
+  width: min(34vw, 440px);
+  height: 100%;
+  background:
+    linear-gradient(90deg, transparent 0 31%, rgba(255,255,255,.11) 31% calc(31% + 1px), transparent calc(31% + 1px)),
+    linear-gradient(90deg, transparent 0 66%, rgba(255,255,255,.11) 66% calc(66% + 1px), transparent calc(66% + 1px));
+  pointer-events: none;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header::after {
+  content: "";
+  position: absolute;
+  left: max(24px, calc((100vw - 1280px) / 2));
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent) 0 92px, rgba(255,255,255,.24) 92px 100%);
+  transform-origin: left;
+  animation: sun57-route-in .9s cubic-bezier(.2,.75,.2,1) both;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header > .absolute {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header > div:not(.absolute) {
+  width: min(calc(100% - 48px), 1280px) !important;
+  max-width: 1280px !important;
+  padding: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header .reveal {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header h1 {
+  order: 2;
+  max-width: 24em;
+  margin: 17px 0 0 !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: clamp(28px, 3.2vw, 44px) !important;
+  font-weight: 720 !important;
+  line-height: 1.28 !important;
+  letter-spacing: -.035em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header h1 + div {
+  order: 1;
+  margin: 0 !important;
+  color: var(--accent) !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 11px !important;
+  font-style: normal !important;
+  font-weight: 750 !important;
+  line-height: 1 !important;
+  letter-spacing: .2em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header h1 + div::before {
+  content: "";
+  display: inline-block;
+  width: 38px;
+  height: 2px;
+  margin-right: 13px;
+  vertical-align: middle;
+  background: currentColor;
+}
+
+/* Current standard-corporate page header block, matched to the same industrial lower-page treatment. */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-section {
+  position: relative;
+  min-height: 224px;
+  margin-top: calc(68px + clamp(8px, 1.1vw, 14px));
+  padding: clamp(58px, 6.5vw, 84px) 0 clamp(48px, 5.5vw, 68px) !important;
+  background: var(--text) !important;
+  color: #fff !important;
+  border-top: 1px solid rgba(255,255,255,.08) !important;
+  border-bottom: 0 !important;
+  overflow: hidden;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: clamp(24px, 6vw, 88px);
+  width: min(34vw, 440px);
+  height: 100%;
+  background:
+    linear-gradient(90deg, transparent 0 31%, rgba(255,255,255,.11) 31% calc(31% + 1px), transparent calc(31% + 1px)),
+    linear-gradient(90deg, transparent 0 66%, rgba(255,255,255,.11) 66% calc(66% + 1px), transparent calc(66% + 1px));
+  pointer-events: none;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-section::after {
+  content: "";
+  position: absolute;
+  left: max(24px, calc((100vw - 1280px) / 2));
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent) 0 92px, rgba(255,255,255,.24) 92px 100%);
+  transform-origin: left;
+  animation: sun57-route-in .9s cubic-bezier(.2,.75,.2,1) both;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-inner {
+  position: relative;
+  z-index: 1;
+  width: min(calc(100% - 48px), 1280px) !important;
+  max-width: 1280px !important;
+  padding: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-list {
+  margin: 0 0 28px !important;
+  color: rgba(255,255,255,.56) !important;
+  font-size: 11px !important;
+  font-weight: 650 !important;
+  letter-spacing: .08em !important;
+  text-transform: uppercase !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-list a {
+  color: rgba(255,255,255,.66) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-list a:hover {
+  color: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-title-row {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-title-en {
+  order: 2;
+  max-width: 24em;
+  margin: 17px 0 0 !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: clamp(28px, 3.2vw, 44px) !important;
+  font-weight: 720 !important;
+  line-height: 1.28 !important;
+  letter-spacing: -.035em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-title-ja {
+  order: 1;
+  color: var(--accent) !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 11px !important;
+  font-style: normal !important;
+  font-weight: 750 !important;
+  line-height: 1 !important;
+  letter-spacing: .2em !important;
+  text-transform: uppercase !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-title-ja::before {
+  content: "";
+  display: inline-block;
+  width: 38px;
+  height: 2px;
+  margin-right: 13px;
+  vertical-align: middle;
+  background: currentColor;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .scph-rule {
+  display: none !important;
+}
+
+/* The works page uses the logistics-pro page-header block. Keep it aligned with the other lower pages. */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] {
+  position: relative;
+  min-height: 224px;
+  margin-top: calc(68px + clamp(8px, 1.1vw, 14px));
+  padding: clamp(58px, 6.5vw, 84px) 0 clamp(48px, 5.5vw, 68px) !important;
+  background: var(--text) !important;
+  color: #fff !important;
+  border-top: 1px solid rgba(255,255,255,.08) !important;
+  border-bottom: 0 !important;
+  overflow: hidden;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"]::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: clamp(24px, 6vw, 88px);
+  width: min(34vw, 440px);
+  height: 100%;
+  background:
+    linear-gradient(90deg, transparent 0 31%, rgba(255,255,255,.11) 31% calc(31% + 1px), transparent calc(31% + 1px)),
+    linear-gradient(90deg, transparent 0 66%, rgba(255,255,255,.11) 66% calc(66% + 1px), transparent calc(66% + 1px));
+  pointer-events: none;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"]::after {
+  content: "";
+  position: absolute;
+  left: max(24px, calc((100vw - 1280px) / 2));
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, var(--accent) 0 92px, rgba(255,255,255,.24) 92px 100%);
+  transform-origin: left;
+  animation: sun57-route-in .9s cubic-bezier(.2,.75,.2,1) both;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] .inner {
+  position: relative;
+  z-index: 1;
+  width: min(calc(100% - 48px), 1280px) !important;
+  max-width: 1280px !important;
+  padding: 0 !important;
+  margin: 0 auto !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] .lgp-crumb {
+  margin: 0 0 28px !important;
+  color: rgba(255,255,255,.56) !important;
+  font-size: 11px !important;
+  font-weight: 650 !important;
+  letter-spacing: .08em !important;
+  text-transform: uppercase !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] .lgp-crumb a {
+  color: rgba(255,255,255,.66) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] .lgp-crumb a:hover {
+  color: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] .label {
+  display: block !important;
+  margin: 0 !important;
+  color: var(--accent) !important;
+  background: none !important;
+  -webkit-background-clip: initial !important;
+  background-clip: initial !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-family: "Inter", sans-serif !important;
+  font-size: 11px !important;
+  font-style: normal !important;
+  font-weight: 750 !important;
+  line-height: 1 !important;
+  letter-spacing: .2em !important;
+  text-transform: uppercase !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] .label::before {
+  content: "";
+  display: inline-block;
+  width: 38px;
+  height: 2px;
+  margin-right: 13px;
+  vertical-align: middle;
+  background: currentColor;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) section[class^="lgph-"] h1 {
+  max-width: 24em;
+  margin: 17px 0 0 !important;
+  color: #fff !important;
+  font-family: inherit !important;
+  font-size: clamp(28px, 3.2vw, 44px) !important;
+  font-weight: 720 !important;
+  line-height: 1.28 !important;
+  letter-spacing: -.035em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header + .bg-gray-50.border-b {
+  padding: 15px 0 !important;
+  background: #fff !important;
+  border-color: var(--border) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header + .bg-gray-50.border-b > div {
+  width: min(calc(100% - 48px), 1280px) !important;
+  max-width: 1280px !important;
+  padding: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header + .bg-gray-50.border-b ul {
+  color: #68767e !important;
+  font-size: 11px !important;
+  letter-spacing: .02em !important;
+}
+
+@keyframes sun57-route-in { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+
+/* Shared type rhythm and section widths. */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) :is(
+  [class^="scsv-"] .label-ja,
+  [class^="cit-"] .label-ja,
+  [class^="scai-"] .label-ja,
+  [class^="scrp-"] .label-ja,
+  .flow-numbered-label,
+  .td-lg-label,
+  .faq-accordion__label
+) {
+  color: var(--accent) !important;
+  font: 750 11px/1.4 "Inter", sans-serif !important;
+  letter-spacing: .18em !important;
+  text-transform: uppercase;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) :is(
+  [class^="scsv-"] .heading-en,
+  [class^="cit-"] .heading-en,
+  [class^="scai-"] .heading-en,
+  [class^="scrp-"] .heading-en,
+  .flow-numbered-heading,
+  .td-lg-heading,
+  .faq-accordion__heading
+) {
+  color: var(--text) !important;
+  font-family: inherit !important;
+  font-size: clamp(30px, 3.8vw, 46px) !important;
+  font-weight: 720 !important;
+  line-height: 1.28 !important;
+  letter-spacing: -.035em !important;
+}
+
+/* Services */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] {
+  padding: 80px 24px 96px !important;
+  background: var(--bg-soft) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .head {
+  display: grid;
+  grid-template-columns: minmax(220px, .65fr) minmax(0, 1.35fr);
+  gap: clamp(32px, 6vw, 88px);
+  align-items: end;
+  max-width: 1120px !important;
+  margin-bottom: 48px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .head :is(.label-ja,.heading-en) {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .head .heading-ja {
+  margin: 0 !important;
+  color: var(--text) !important;
+  font-size: clamp(25px, 3vw, 34px) !important;
+  font-weight: 720 !important;
+  line-height: 1.45 !important;
+  letter-spacing: -.025em;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .head .description {
+  margin: 0 !important;
+  padding-left: 28px;
+  border-left: 2px solid var(--accent);
+  font-size: 15px !important;
+  line-height: 1.95 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  gap: 1px !important;
+  background: var(--border);
+  border: 1px solid var(--border);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card {
+  display: grid !important;
+  grid-template-columns: minmax(180px, .78fr) minmax(0, 1.22fr);
+  min-height: 286px;
+  background: #fff !important;
+  box-shadow: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] a.card:hover {
+  transform: none !important;
+  background: #faf9f5 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-img {
+  aspect-ratio: auto !important;
+  min-height: 100%;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: clamp(28px, 3.5vw, 46px) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-no,
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-arrow {
+  color: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-title-en {
+  color: var(--text) !important;
+  font-size: 20px !important;
+  line-height: 1.45;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-desc {
+  color: var(--text-mute) !important;
+  line-height: 1.9 !important;
+}
+
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-numbered-section {
+  padding: 88px 24px 102px !important;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-numbered-inner {
+  max-width: 1120px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-numbered-heading {
+  margin-bottom: 56px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-steps {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 2px solid var(--border);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step {
+  display: block !important;
+  position: relative;
+  padding: 48px clamp(18px, 2.5vw, 34px) 0 0 !important;
+  border: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step::before {
+  content: "";
+  position: absolute;
+  top: -11px;
+  left: 0;
+  width: 20px;
+  height: 20px;
+  border: 7px solid var(--bg);
+  border-radius: 50%;
+  background: var(--text);
+  box-shadow: 0 0 0 1px var(--border-strong);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step-num {
+  display: block !important;
+  width: auto !important;
+  height: auto !important;
+  margin-bottom: 15px;
+  border-radius: 0 !important;
+  background: transparent !important;
+  color: var(--accent) !important;
+  font: 800 12px/1 "Inter", sans-serif !important;
+  letter-spacing: .12em;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step-body { padding: 0 !important; }
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step-title {
+  font-size: 19px !important;
+  line-height: 1.5 !important;
+}
+
+/* Company */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-section {
+  padding: 84px 24px 96px;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-grid {
+  grid-template-columns: minmax(320px, .88fr) minmax(420px, 1.12fr) !important;
+  width: min(100%, 1120px);
+  min-height: 560px !important;
+  margin: 0 auto;
+  background: #fff;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-photo-wrap {
+  padding: 0 !important;
+  overflow: hidden !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-photo-wrap::before { display: none !important; }
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-text {
+  padding: clamp(44px, 6vw, 78px) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-label {
+  color: var(--accent) !important;
+  font: 750 11px/1.4 "Inter", sans-serif !important;
+  font-style: normal !important;
+  letter-spacing: .18em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] :is(.about-label,.about-en-heading) {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-label::before { background: currentColor !important; }
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-en-heading {
+  margin: 12px 0 30px !important;
+  color: var(--text) !important;
+  background: none !important;
+  -webkit-text-fill-color: currentColor !important;
+  font-family: inherit !important;
+  font-size: clamp(38px, 5vw, 58px) !important;
+  font-weight: 720 !important;
+  letter-spacing: -.045em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-catch {
+  font-size: clamp(24px, 3vw, 34px) !important;
+  font-weight: 720 !important;
+  line-height: 1.55 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-desc {
+  color: var(--text-mute) !important;
+  font-size: 15px !important;
+  line-height: 2 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] [class^="cit-"] {
+  padding: 88px 24px 102px !important;
+  background: var(--bg-soft) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] [class^="cit-"] .inner {
+  max-width: 960px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] [class^="cit-"] tbody tr:first-child {
+  border-top: 2px solid var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] [class^="cit-"] th {
+  background: transparent !important;
+  color: var(--text) !important;
+  border-right: 1px solid var(--border);
+}
+
+/* Works */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] section[class^="lux-r-wk-"] {
+  padding: 56px 0 104px !important;
+  background: var(--bg-soft) !important;
+  color: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-inner {
+  max-width: 1280px !important;
+  padding: 0 24px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-head {
+  margin-bottom: 54px !important;
+  text-align: left !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] :is(.lux-r-wk-heading-en,.lux-r-wk-heading-ja,.lux-r-wk-title) {
+  color: var(--text) !important;
+  font-family: inherit !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-heading-en {
+  font-size: clamp(34px, 4vw, 52px) !important;
+  font-weight: 720 !important;
+  letter-spacing: -.04em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] :is(.lux-r-wk-label,.lux-r-wk-no) {
+  color: var(--accent) !important;
+  font-family: "Inter", sans-serif !important;
+  font-style: normal !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-rule {
+  margin: 25px 0 0 !important;
+  background: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-filter {
+  justify-content: flex-start !important;
+  margin-bottom: 44px !important;
+  border-color: var(--border) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-fbtn {
+  border-color: var(--border-strong) !important;
+  background: transparent !important;
+  color: var(--text) !important;
+  font-family: "Inter", sans-serif !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-fbtn.is-active {
+  border-color: var(--text) !important;
+  background: var(--text) !important;
+  color: #fff !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 54px 28px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child {
+  grid-column: 1 / -1;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.55fr) minmax(260px, .45fr);
+  grid-template-rows: auto auto 1fr;
+  column-gap: clamp(36px, 5vw, 72px);
+  align-items: start;
+  padding-bottom: 42px;
+  border-bottom: 1px solid var(--border);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child .lux-r-wk-img {
+  grid-column: 1;
+  grid-row: 1 / 4;
+  aspect-ratio: 16/9 !important;
+  margin: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child :is(.lux-r-wk-no,.lux-r-wk-title,.lux-r-wk-meta) {
+  grid-column: 2;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child .lux-r-wk-no {
+  margin-top: 10px;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child .lux-r-wk-title {
+  margin-top: 18px;
+  font-size: clamp(26px, 3vw, 38px) !important;
+  line-height: 1.45 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-img {
+  aspect-ratio: 16/10 !important;
+  margin-bottom: 20px !important;
+  background: #d5dbdd !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-img img {
+  filter: saturate(.72) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-title {
+  font-size: 19px !important;
+  font-weight: 700 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-meta {
+  color: #69777f !important;
+}
+
+/* Recruit and detail pages */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] {
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] section.sec {
+  padding: 88px 24px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] section.sec.alt {
+  background: var(--bg-soft) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .msg-grid {
+  gap: clamp(48px, 7vw, 88px) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .msg-body .heading-en {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .msg-body .heading-ja {
+  color: var(--text) !important;
+  font-size: clamp(24px, 2.6vw, 30px) !important;
+  font-weight: 720 !important;
+  line-height: 1.55 !important;
+  letter-spacing: -.025em;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .msg-img::before {
+  top: -14px !important;
+  right: -14px !important;
+  width: 42% !important;
+  height: 42% !important;
+  background: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] :is(.job,.voice,.benefit) {
+  border: 1px solid var(--border) !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] :is(a.job,a.voice):hover {
+  transform: translateY(-3px) !important;
+  box-shadow: 0 14px 28px rgba(11,17,23,.08) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .cta-section {
+  padding: 86px 24px !important;
+  background: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .cta-section a {
+  border: 1px solid #fff;
+  background: transparent !important;
+  color: #fff !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] .cta-section a:hover {
+  border-color: var(--accent);
+  background: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scjd-"] .crumb {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) :is([class^="scjd-"],[class^="scvd-"]) {
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) :is([class^="scjd-"],[class^="scvd-"]) .inner {
+  padding: 76px 24px 96px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scjd-"] .hero-img {
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scjd-"] .hero-img::after {
+  left: 0 !important;
+  bottom: 0 !important;
+  border-radius: 0 !important;
+  background: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scvd-"] .pull-quote {
+  border-left-color: var(--accent) !important;
+  background: var(--bg-soft) !important;
+  color: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scvd-"] .message-block,
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scjd-"] .entry-cta {
+  border-radius: 0 !important;
+  background: var(--text) !important;
+}
+
+/* News */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] #news {
+  padding: 58px 0 96px !important;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] #news > div > .flex:first-child {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] #news > div > .grid {
+  margin-top: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] #news > div {
+  width: min(calc(100% - 48px), 1120px) !important;
+  max-width: 1120px !important;
+  padding: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] .news-theme-label,
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] .news-theme-category {
+  color: var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] .news-theme-label::before {
+  background: currentColor !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] .news-theme-heading {
+  color: var(--text) !important;
+  font-family: inherit !important;
+  font-size: clamp(38px, 5vw, 58px) !important;
+  font-weight: 720 !important;
+  letter-spacing: -.04em;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] .news-theme-tab {
+  border-radius: 0 !important;
+  background: transparent !important;
+  border: 1px solid var(--border) !important;
+  color: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/news"] .news-theme-tab.news-tab-active {
+  border-color: var(--text) !important;
+  background: var(--text) !important;
+  color: #fff !important;
+}
+
+/* Access, FAQ, legal and form pages */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/bases"] [class^="scai-"] {
+  padding: 76px 24px 96px !important;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/bases"] [class^="scai-"] .map,
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/bases"] [class^="scai-"] iframe {
+  border-radius: 0 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/faq"] .faq-accordion {
+  padding-top: 76px !important;
+  padding-bottom: 88px !important;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/faq"] .faq-accordion__item {
+  border-radius: 0 !important;
+  border-color: var(--border) !important;
+  box-shadow: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/faq"] :is(.faq-accordion__label,.faq-accordion__heading) {
+  display: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/privacy"] .td-lg-section {
+  padding: 76px 24px 96px !important;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/privacy"] .td-lg-inner {
+  max-width: 860px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/privacy"] .td-lg-section-title {
+  border-left: 2px solid var(--accent) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main :is([data-page="/contact"],[data-page="/recruit/entry"]) .contact-form-section {
+  padding: 72px 24px 96px !important;
+  background: var(--bg) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main :is([data-page="/contact"],[data-page="/recruit/entry"]) .contact-form-inner {
+  max-width: 820px !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main :is([data-page="/contact"],[data-page="/recruit/entry"]) :is(.contact-input,.contact-select,.contact-textarea,.contact-file) {
+  border-color: var(--border-strong) !important;
+  border-radius: 0 !important;
+  background: #fff !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main :is([data-page="/contact"],[data-page="/recruit/entry"]) :is(.contact-input,.contact-select,.contact-textarea):focus {
+  border-color: var(--accent) !important;
+  box-shadow: 0 0 0 3px rgba(228,85,50,.12);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main :is([data-page="/contact"],[data-page="/recruit/entry"]) .contact-submit {
+  border-radius: 0 !important;
+  background: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main :is([data-page="/contact"],[data-page="/recruit/entry"]) .contact-submit:hover:not(:disabled) {
+  background: var(--accent) !important;
+}
+
+/* Common CTA: square industrial panel, no decorative ring. */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .cta-box-ring {
+  max-width: 1120px !important;
+  border-left: 6px solid var(--accent);
+  border-radius: 0 !important;
+  background: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) .cta-box-ring::before {
+  display: none !important;
+}
+
+/* Runtime-generated detail pages (services/news/interviews) use the same system. */
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) :is(#news-detail-container,#works-detail-container,#services-detail-container,#products-detail-container) {
+  padding-top: 96px !important;
+  padding-bottom: 104px !important;
+  background: var(--bg);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-breadcrumb {
+  margin-bottom: 30px !important;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--border);
+  color: #68767e !important;
+  font: 600 11px/1.6 "Noto Sans JP", sans-serif !important;
+  letter-spacing: .02em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-breadcrumb a:hover { color: var(--accent) !important; }
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__heading {
+  position: relative;
+  margin-bottom: 64px !important;
+  padding: 22px 0 42px !important;
+  border-bottom: 2px solid var(--border) !important;
+  background: transparent !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__heading::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -2px;
+  width: 76px;
+  height: 2px;
+  background: var(--accent);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__heading p {
+  margin-bottom: 18px !important;
+  color: var(--accent) !important;
+  font: 750 11px/1 "Inter", sans-serif !important;
+  letter-spacing: .2em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__heading h1 {
+  max-width: 18em;
+  color: var(--text) !important;
+  font-size: clamp(32px, 4.5vw, 54px) !important;
+  font-weight: 720 !important;
+  line-height: 1.28 !important;
+  letter-spacing: -.04em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__layout {
+  grid-template-columns: minmax(320px, .9fr) minmax(0, 1.1fr) !important;
+  gap: clamp(48px, 7vw, 88px) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__visual::after { display: none !important; }
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__visual img {
+  aspect-ratio: 4/5 !important;
+  border-radius: 0 !important;
+  filter: saturate(.8);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__eyebrow {
+  color: var(--accent) !important;
+  font: 750 11px/1.4 "Inter", sans-serif !important;
+  letter-spacing: .18em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__lead {
+  font-size: clamp(18px, 2vw, 22px) !important;
+  line-height: 1.85 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__body {
+  color: var(--text-mute) !important;
+  font-size: 15px !important;
+  line-height: 2 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__body h2 {
+  margin: 30px 0 10px;
+  color: var(--text);
+  font-size: 17px;
+  line-height: 1.6;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__actions a {
+  border-color: var(--text) !important;
+  border-radius: 0 !important;
+  color: var(--text) !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__actions a.is-primary {
+  border-color: var(--text) !important;
+  background: var(--text) !important;
+  color: #fff !important;
+  box-shadow: none !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__actions a:hover {
+  border-color: var(--accent) !important;
+  background: var(--accent) !important;
+  color: #fff !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-section {
+  width: min(calc(100% - 48px), 1120px);
+  padding-top: 56px;
+  color: var(--text);
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-title {
+  color: var(--text) !important;
+  font-size: clamp(28px, 4vw, 46px) !important;
+  font-weight: 720 !important;
+  line-height: 1.4 !important;
+  letter-spacing: -.035em !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) :is(.sun-article-category,.sun-article-date) { color: var(--accent) !important; }
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-main {
+  font-size: 15px !important;
+  line-height: 1.95 !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-main :is(h2,h3) {
+  color: var(--text) !important;
+  font-family: inherit !important;
+}
+body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-article-sidebar {
+  border-color: var(--border) !important;
+}
+
+@media (max-width: 900px) {
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .grid {
+    grid-template-columns: 1fr !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-grid {
+    grid-template-columns: 1fr !important;
+    min-height: 0 !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/company"] .about-photo-wrap {
+    aspect-ratio: 16/10;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 42px 0;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__layout {
+    grid-template-columns: 1fr !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__visual {
+    width: min(100%, 620px);
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) .sun-service-detail__visual img {
+    aspect-ratio: 16/10 !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child {
+    display: block !important;
+    padding-bottom: 34px;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-card:first-child .lux-r-wk-img {
+    aspect-ratio: 16/10 !important;
+    margin-bottom: 20px !important;
+  }
+}
+
+@media (max-width: 640px) {
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header {
+    min-height: 0;
+    padding: 58px 0 44px !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header > div:not(.absolute),
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header + .bg-gray-50.border-b > div {
+    width: calc(100% - 32px) !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header h1 {
+    font-size: 32px !important;
+    line-height: 1.3 !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card {
+    grid-template-columns: 1fr !important;
+    min-height: 0;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .head {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .head .description {
+    padding: 16px 0 0;
+    border-top: 2px solid var(--accent);
+    border-left: 0;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] [class^="scsv-"] .card-img {
+    aspect-ratio: 16/10 !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-steps {
+    display: block;
+    padding-left: 20px;
+    border-top: 0;
+    border-left: 2px solid var(--border);
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step {
+    padding: 0 0 38px 28px !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/servise"] .flow-step::before {
+    top: 2px;
+    left: -31px;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main [data-page="/works"] [class^="lux-r-wk-"] .lux-r-wk-grid {
+    grid-template-columns: 1fr !important;
+  }
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) [class^="scrp-"] :is(.jobs,.voices,.benefits) {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body:is([data-site-id="sun-57"],[data-design-profile="industrial-journey"]) #app-main .page:not([data-page="/"]) #page-header::after {
+    animation: none;
+  }
+}
+
+/* ライブビルダーから任意位置へ追加できる基本パーツ。全デザインでサイトの色と書体を継承する。 */
+.sun-basic-block {
+  width: 100%;
+  padding: 56px 24px;
+  color: var(--text, var(--color-text, #20242a));
+  font-family: inherit;
+}
+.sun-basic-block__inner {
+  width: min(100%, 1120px);
+  margin: 0 auto;
+}
+.sun-basic-text--center { text-align: center; }
+.sun-basic-text__label {
+  margin: 0 0 12px;
+  color: var(--accent, var(--primary, #1769aa));
+  font-size: 13px;
+  font-weight: 700;
+}
+.sun-basic-text__heading {
+  margin: 0;
+  color: inherit;
+  font-family: inherit;
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+.sun-basic-text__body {
+  max-width: 780px;
+  margin-top: 20px;
+  color: inherit;
+  font-size: 16px;
+  line-height: 1.9;
+  opacity: .82;
+}
+.sun-basic-text--center .sun-basic-text__body { margin-right: auto; margin-left: auto; }
+.sun-basic-button { padding-top: 24px; padding-bottom: 48px; }
+.sun-basic-button--center .sun-basic-block__inner { text-align: center; }
+.sun-basic-button--right .sun-basic-block__inner { text-align: right; }
+.sun-basic-button__link {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 12px 22px;
+  border: 1px solid var(--accent, var(--primary, #1769aa));
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.4;
+  letter-spacing: 0;
+  text-decoration: none;
+  transition: opacity .16s ease, transform .16s ease;
+}
+.sun-basic-button__link--primary {
+  background: var(--accent, var(--primary, #1769aa));
+  color: var(--sun-cta-text, #fff);
+}
+.sun-basic-button__link--outline {
+  background: transparent;
+  color: var(--accent, var(--primary, #1769aa));
+}
+.sun-basic-button__link--text {
+  min-height: 40px;
+  padding: 6px 0;
+  border-width: 0 0 1px;
+  border-radius: 0;
+  background: transparent;
+  color: var(--accent, var(--primary, #1769aa));
+}
+.sun-basic-button__link:hover { opacity: .82; transform: translateY(-1px); }
+@media (max-width: 760px) {
+  .sun-basic-block { padding: 40px 20px; }
+  .sun-basic-text__heading { font-size: 28px; }
+  .sun-basic-button { padding-top: 16px; padding-bottom: 36px; }
+}
+
+@media (max-width: 760px) {
+  .sun-article-section { width: min(100% - 32px, 720px); padding: 64px 0; }
+  .sun-article-title { font-size: clamp(21px, 6.5vw, 27px); }
+  .sun-article-layout { grid-template-columns: 1fr; gap: 44px; }
+  .sun-article-sidebar {
+    position: static;
+    padding: 28px 0 0;
+    border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+    border-left: 0;
+  }
+  .sun-article-taxonomy { grid-template-columns: 1fr; }
+  .sun-article-pager { grid-template-columns: 1fr auto 1fr; gap: 10px; }
+  .sun-article-pager strong { display: none; }
+  .sun-article-pager__back { padding: 0 12px; }
+  .sun-article-pager__next { text-align: left; }
+  .sun-form-confirm__list { grid-template-columns: 1fr; }
+  .sun-form-confirm__list dt { border-bottom: 0; }
+  .sun-form-confirm__actions { display: grid; grid-template-columns: 1fr 1fr; }
+  .sun-product-detail { grid-template-columns: 1fr; }
+  .sun-product-detail__summary { order: -1; }
+  .sun-product-detail__summary h1 { font-size: clamp(28px, 9vw, 40px); }
+  .sun-service-detail__layout { grid-template-columns: 1fr; }
+  .sun-service-detail__visual { position: relative; top: auto; width: min(100%, 680px); }
+  .sun-service-detail__visual img { aspect-ratio: 16/10; }
+  .sun-interview-detail__hero { grid-template-columns: 1fr; }
+  .sun-interview-detail__portrait { width: min(78vw, 300px); margin: 0 auto; }
+  .sun-interview-detail__identity h1 { font-size: clamp(28px, 8.5vw, 38px); }
+  .sun-interview-detail__gallery { grid-template-columns: 1fr; }
+}
+/* ── 全企業テンプレート共通: 主要CTAの視認性（適用範囲を限定）──────────
+   ヘッダーのCTA・ヒーロー/CTAブロック・お問い合わせ/予約/採用の各セクション内、
+   およびフォーム送信ボタンだけをブランドのアクセント色で統一する。
+   フッターのサイトマップや本文中のテキストリンク（同じ href でも）には効かせない
+   ＝ CTAゾーンを親に持つものだけに限定し、footer 配下は除外する。
+   ghost/secondary は比較対象として形状のまま残す。 */
+body :is(header, [class*="hero"], [class*="cta"], [class*="contact"], [class*="reserv"], [class*="recruit"], [class*="banner"], form) :is(
+  a[href="/contact"],
+  a[href="/recruit/entry"],
+  a[href="/reservation"],
+  a[href*="/reserve"],
+  button[type="submit"],
+  input[type="submit"]
+):not(.ghost):not(.tm-btn--ghost):not(.au-tour__link):not([class*="secondary"]):not(footer *) {
+  background: var(--sun-cta-bg, var(--accent, var(--primary, #1769aa))) !important;
+  color: var(--sun-cta-text, #fff) !important;
+  border-color: var(--sun-cta-bg, var(--accent, var(--primary, #1769aa))) !important;
+  box-shadow: 0 10px 24px color-mix(in srgb, var(--sun-cta-bg, var(--accent, #1769aa)) 28%, transparent) !important;
+  font-weight: 700;
+}
+body :is(header, [class*="hero"], [class*="cta"], [class*="contact"], [class*="reserv"], [class*="recruit"], [class*="banner"], form) :is(
+  a[href="/contact"],
+  a[href="/recruit/entry"],
+  a[href="/reservation"],
+  a[href*="/reserve"],
+  button[type="submit"],
+  input[type="submit"]
+):not(.ghost):not(.tm-btn--ghost):not(.au-tour__link):not([class*="secondary"]):not(footer *):hover {
+  filter: saturate(1.08) brightness(.92);
+  transform: translateY(-2px);
+}
+@media (prefers-reduced-motion: reduce) {
+  body :is(header, [class*="hero"], [class*="cta"], [class*="contact"], [class*="reserv"], [class*="recruit"], [class*="banner"], form) :is(a[href="/contact"],a[href="/recruit/entry"],a[href="/reservation"],a[href*="/reserve"],button[type="submit"],input[type="submit"]):not(.au-tour__link):not(footer *) {
+    transition: none !important;
+  }
+}
+
+</style>
+<meta name="robots" content="noindex, nofollow, noarchive"><link rel="stylesheet" href="/yamamoto-perfumery-review/review.css"></head>
+<body class="yp ys-site ys-lower" data-template="yamamoto-perfumery" id="ys-top">
+<a href="#ys-main" class="ys-skip">本文へ移動</a>
+<header class="ys-header">
+  <a class="ys-logo" href="/yamamoto-perfumery-review/"><img src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/logo.png" alt="山本香料株式会社"></a>
+  <nav class="ys-desktop-navigation" aria-label="メインメニュー">
+    <div class="ys-nav-item"><a href="/yamamoto-perfumery-review/about/">山本香料について</a>
+    <div class="ys-megapanel"><div class="ys-wrap">
+      <div><p class="ys-kicker"></p><a href="/yamamoto-perfumery-review/about/">山本香料について ⟶</a></div>
+      <div class="ys-submenu"><a href="/yamamoto-perfumery-review/about/message/">代表メッセージ</a><a href="/yamamoto-perfumery-review/about/company/">会社概要</a></div>
+    </div></div>  </div>
+    <div class="ys-nav-item"><a href="/yamamoto-perfumery-review/business/">事業紹介</a>
+    <div class="ys-megapanel"><div class="ys-wrap">
+      <div><p class="ys-kicker"></p><a href="/yamamoto-perfumery-review/business/">事業紹介 ⟶</a></div>
+      <div class="ys-submenu"><a href="/yamamoto-perfumery-review/business/laboratory/">研究所・アロマトロン</a><a href="/yamamoto-perfumery-review/business/kashiwara/">柏原工場</a><a href="/yamamoto-perfumery-review/business/quality/">品質保証</a></div>
+    </div></div>  </div>
+    <div class="ys-nav-item"><a href="/yamamoto-perfumery-review/products/">精油</a>
+    <div class="ys-megapanel"><div class="ys-wrap">
+      <div><p class="ys-kicker"></p><a href="/yamamoto-perfumery-review/products/">精油 ⟶</a></div>
+      <div class="ys-submenu"><a href="/yamamoto-perfumery-review/products/natural/">天然精油</a><a href="/yamamoto-perfumery-review/products/organic/">オーガニック精油</a><a href="/yamamoto-perfumery-review/products/fragrance/">香粧品香料</a><a href="/yamamoto-perfumery-review/products/flavor/">食品香料</a><a href="/yamamoto-perfumery-review/products/ceramide/">セラミド</a><a href="/yamamoto-perfumery-review/products/oem/">一般製品・OEM</a></div>
+    </div></div>  </div>
+    <div class="ys-nav-item"><a href="/yamamoto-perfumery-review/sustainability/">サステナビリティ</a>
+    <div class="ys-megapanel"><div class="ys-wrap">
+      <div><p class="ys-kicker"></p><a href="/yamamoto-perfumery-review/sustainability/">サステナビリティ ⟶</a></div>
+      <div class="ys-submenu"></div>
+    </div></div>  </div>
+    <div class="ys-nav-item"><a href="/yamamoto-perfumery-review/news/">お知らせ</a>
+    <div class="ys-megapanel"><div class="ys-wrap">
+      <div><p class="ys-kicker"></p><a href="/yamamoto-perfumery-review/news/">お知らせ ⟶</a></div>
+      <div class="ys-submenu"></div>
+    </div></div>  </div>
+    <div class="ys-nav-item"><a href="/yamamoto-perfumery-review/recruit/">採用情報</a>
+      </div>
+    </nav>
+  <a class="ys-button ys-header-contact" href="/yamamoto-perfumery-review/contact/">お問い合わせ<span aria-hidden="true">↗</span></a>  <details class="ys-mobile-menu">
+    <summary aria-label="メニュー"><i aria-hidden="true"></i></summary>
+    <nav aria-label="メインメニュー">
+            <details><summary>山本香料について</summary>
+        <a href="/yamamoto-perfumery-review/about/">山本香料についてトップへ</a>
+        <a href="/yamamoto-perfumery-review/about/message/">代表メッセージ</a><a href="/yamamoto-perfumery-review/about/company/">会社概要</a>      </details>            <details><summary>事業紹介</summary>
+        <a href="/yamamoto-perfumery-review/business/">事業紹介トップへ</a>
+        <a href="/yamamoto-perfumery-review/business/laboratory/">研究所・アロマトロン</a><a href="/yamamoto-perfumery-review/business/kashiwara/">柏原工場</a><a href="/yamamoto-perfumery-review/business/quality/">品質保証</a>      </details>            <details><summary>精油</summary>
+        <a href="/yamamoto-perfumery-review/products/">精油トップへ</a>
+        <a href="/yamamoto-perfumery-review/products/natural/">天然精油</a><a href="/yamamoto-perfumery-review/products/organic/">オーガニック精油</a><a href="/yamamoto-perfumery-review/products/fragrance/">香粧品香料</a><a href="/yamamoto-perfumery-review/products/flavor/">食品香料</a><a href="/yamamoto-perfumery-review/products/ceramide/">セラミド</a><a href="/yamamoto-perfumery-review/products/oem/">一般製品・OEM</a>      </details>            <details><summary>サステナビリティ</summary>
+        <a href="/yamamoto-perfumery-review/sustainability/">サステナビリティトップへ</a>
+              </details>            <details><summary>お知らせ</summary>
+        <a href="/yamamoto-perfumery-review/news/">お知らせトップへ</a>
+              </details>            <a href="/yamamoto-perfumery-review/recruit/">採用情報</a>            <a class="ys-button " href="/yamamoto-perfumery-review/contact/">お問い合わせ<span aria-hidden="true">→</span></a>    </nav>
+  </details>
+</header>
+<main id="ys-main"><aside class="customer-review-note" aria-label="確認用サイトのお知らせ">制作中・確認用 ｜ 一部の写真は確認中です。</aside>
+<section class="ys-band">
+  <div class="ys-band-art" aria-hidden="true"></div>  <svg class="ys-band-lines" viewBox="0 0 1440 420" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M-20 352C120 280 240 350 400 326S770 250 910 190 1250 128 1460 80"></path>
+    <path d="M-20 380C120 300 230 367 380 352S782 268 900 214 1240 150 1460 96"></path>
+    <path d="M-20 404C110 330 240 391 370 376S794 286 896 236 1250 178 1460 118"></path>
+  </svg>
+  <div class="ys-wrap ys-band-copy">
+        <p class="ys-kicker ys-section-label"><span class="ys-kicker-text">Products</span></p>
+        <h1>天然精油</h1>
+    <p class="ys-band-en">Natural Essential Oil</p>    <nav class="ys-breadcrumb" aria-label="現在地">
+              <a href="/yamamoto-perfumery-review/">TOP</a>
+              <a href="/yamamoto-perfumery-review/products/">製品紹介</a>
+              <a href="/yamamoto-perfumery-review/products/natural/">天然精油</a>
+              <a href="/yamamoto-perfumery-review/products/natural/#csv-032bfbe73ef790dd0e25">フローラル</a>
+            <span aria-current="page">OTTO ROSE</span>
+    </nav>
+  </div>
+</section>
+<nav class="ys-siblings" aria-label="このグループのページ">
+  <div class="ys-wrap">    <a href="/yamamoto-perfumery-review/products/natural/" aria-current="page">天然精油</a>
+      <a href="/yamamoto-perfumery-review/products/organic/">オーガニック精油</a>
+      <a href="/yamamoto-perfumery-review/products/oem/">一般製品・OEM</a>
+      <a href="/yamamoto-perfumery-review/products/fragrance/">香粧品香料</a>
+      <a href="/yamamoto-perfumery-review/products/flavor/">食品香料</a>
+      <a href="/yamamoto-perfumery-review/products/ceramide/">セラミド</a>
+  </div>
+</nav>
+<section class="yp-section"><div class="yp-narrow">
+  <p class="yp-family"><i style="background:#C58AA3"></i><em>Floral</em>フローラル</p>  <h2 class="yp-oil-name">OTTO ROSE</h2>
+  <p class="yp-botanical">Rosa damascena</p>  <div class="yp-about yp-about-text">
+        <div><div class="yp-kicker">About</div><h3>この精油について</h3>
+      <div class="yp-description"><p>さまざまな色彩と芳醇な香りで私たちを楽しませてくれているバラが地球上に現れたのは今から約3500万年前、ブルガリアでローズオイルの生産が始まったのは約330年前と言われています。今日のローズの採油に利用されている品種は、幾世代の変化を繰り返して改良されてきたもので、ブルガリアにおけるバラはRosa damascena（ダマスクローズ）を原種としています。当初花弁が5枚だったものが約千年にも及ぶバラ育成者の努力の結果、35枚程度の精油分を含有する独特のピンク色の大型花弁をもつ品種に改良され、ブルガリアではこの種をDamascena Mill Kazanlikと称しています。このブルガリア産ローズは通称「バラの谷」と呼ばれる、ブルガリア国土中央を走るバルカン山脈とスレドゴナ山脈にはさまれた地域で毎年5月から6月にかけて収<span class="ys-ending">穫されます。</span></p><p>ローズオイルは憂鬱な気分や緊張、ストレスを和らげてくれるだけでなく、肩こり、便秘、女性独特の症状の緩和にも効果的と言われており、最近では脂質代謝を調節し皮膚の老化防止効果があるというデータも発表さ<span class="ys-ending">れています。</span></p></div>
+    </div>
+  </div></div></section>
+<section class="yp-section yp-cream"><div class="yp-narrow">
+  <div class="yp-kicker">Data</div><h3>基本情報</h3>
+  <dl class="yp-spec">
+    <div><dt>化粧品成分表示名称</dt><dd>ダマスクバラ花油</dd></div><div><dt>INCI名</dt><dd>ROSA DAMASCENA FLOWER OIL</dd></div><div><dt>学名</dt><dd>Rosa damascena</dd></div><div><dt>科名</dt><dd>バラ科</dd></div><div><dt>産地</dt><dd>ブルガリア</dd></div><div><dt>採油部位</dt><dd>花</dd></div><div><dt>採油方法</dt><dd>水蒸気蒸留</dd></div><div><dt>主な成分</dt><dd>β-Phenylethyl alcohol, Geraniol, Nerol, Citronellol</dd></div>  </dl>  <p class="yp-note">※ 収穫状況に応じて産地が異なる場合が<span class="ys-ending">ございます。</span>
+※ONLINE SHOPではオーガニック精油の取り扱いは<span class="ys-ending">ありません。</span></p>  <div class="yp-actions">
+    <a href="/yamamoto-perfumery-review/contact/">この精油について問い合わせる <span aria-hidden="true">⟶</span></a>
+    <a class="yp-outline" target="_blank" rel="noopener noreferrer">ONLINE SHOPで見る <span aria-hidden="true">↗</span></a>  </div>
+  <a class="yp-organic" href="/yamamoto-perfumery-review/products/otto-rose-oil-organic/">
+    <span><small>ORGANIC</small>オーガニック精油もございます</span><em>Rose <span aria-hidden="true">⟶</span></em>
+  </a></div></section>
+<section class="yp-section"><div class="yp-wide">
+  <div class="yp-related-head"><div><div class="yp-kicker">Floral</div>
+    <h3>フローラルのほかの精油</h3></div><a href="/yamamoto-perfumery-review/products/natural/#csv-032bfbe73ef790dd0e25">フローラルの一覧へ <span aria-hidden="true">⟶</span></a></div>
+  <div class="yp-oil-grid">    <a href="/yamamoto-perfumery-review/products/ylang-ylang-complete/"><span class="yp-oil-label">YLANG YLANG COMPLETE</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/geranium-oil-nq/"><span class="yp-oil-label">GERANIUM OIL</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/abaolute-rose-morocco/"><span class="yp-oil-label">ABSOLUTE ROSE MOROCCO</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/jasmin-absolute/"><span class="yp-oil-label">JASMIN ABSOLUTE</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/neroli-oil-tunisia/"><span class="yp-oil-label">NEROLI OIL</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/palmarosa-indes/"><span class="yp-oil-label">PALMAROSA INDES</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/magnolia-flowers-china/"><span class="yp-oil-label">MAGNOLIA FLOWERS CHINA</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/magnolia-leaves-china/"><span class="yp-oil-label">MAGNOLIA LEAVES CHINA</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/osmanthus-absolute/"><span class="yp-oil-label">OSMANTHUS ABSOLUTE</span><span aria-hidden="true">⟶</span></a>
+      <a href="/yamamoto-perfumery-review/products/violet-leaf-absolute/"><span class="yp-oil-label">VIOLET LEAF ABSOLUTE</span><span aria-hidden="true">⟶</span></a>
+  </div>
+</div></section><section class="yp-section yp-cream"><div class="yp-wide">
+  <div class="yp-kicker">Products</div><h3>そのほかの製品</h3>
+  <div class="ys-related-products"><a href="/yamamoto-perfumery-review/products/organic/">
+          <img loading="lazy" src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/cat-organic-b.jpg" alt="精油を保管する褐色の瓶">          <span>オーガニック精油 <i aria-hidden="true">→</i></span>
+        </a><a href="/yamamoto-perfumery-review/products/oem/">
+          <img loading="lazy" src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/pkg-spray.jpg" alt="マスクに吹くアロマ">          <span>一般製品・OEM <i aria-hidden="true">→</i></span>
+        </a><a href="/yamamoto-perfumery-review/products/fragrance/">
+          <img loading="lazy" src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/cat-fragrance-b.jpg" alt="バラの花">          <span>香粧品香料 <i aria-hidden="true">→</i></span>
+        </a><a href="/yamamoto-perfumery-review/products/flavor/">
+          <img loading="lazy" src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/cat-flavor-b.jpg" alt="葉と精油を並べた卓上">          <span>食品香料 <i aria-hidden="true">→</i></span>
+        </a><a href="/yamamoto-perfumery-review/products/ceramide/">
+          <img loading="lazy" src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/cat-other-b.jpg" alt="白いボトルとタオル">          <span>セラミド <i aria-hidden="true">→</i></span>
+        </a></div></div></section>
+<section class="ys-cta" id="contact">
+  <div class="ys-cta-art" aria-hidden="true"></div>  <div class="ys-wrap ys-copy">
+        <p class="ys-kicker ys-section-label"><span class="ys-kicker-text">Contact</span></p>
+        <h2>まだない香りを、<br class="ys-mobile-break">一緒に。</h2>
+    <div class="ys-prose"><p>香りの開発や製品づくりについて、<br class="ys-mobile-break">どうぞお気軽にご相談ください。</p></div>    <a class="ys-button ys-filled" href="/yamamoto-perfumery-review/contact/">お問い合わせ<span aria-hidden="true">→</span></a>  </div>
+</section>
+</main>
+<footer class="ys-footer">
+  <div class="ys-wrap">
+    <div class="ys-footer-main">
+      <div><a class="ys-footer-logo" href="/yamamoto-perfumery-review/"><img src="/yamamoto-perfumery-review/sun-engine/assets/demo/ys11-sun-1/logo.png" alt="山本香料株式会社"></a>
+            <p>TEL 06-6261-5801</p></div>
+      <nav class="ys-footer-desktop" aria-label="サイトマップ">
+      <div><a class="ys-footer-heading" href="/yamamoto-perfumery-review/about/">山本香料について</a>
+      <a href="/yamamoto-perfumery-review/about/message/">代表メッセージ</a><a href="/yamamoto-perfumery-review/about/company/">会社概要</a><a href="/yamamoto-perfumery-review/about/company/#history">沿革</a><a href="/yamamoto-perfumery-review/about/company/#locations">拠点（アクセス）</a>            </div><div><a class="ys-footer-heading" href="/yamamoto-perfumery-review/business/">事業紹介</a>
+      <a href="/yamamoto-perfumery-review/business/laboratory/">研究所・アロマトロン</a><a href="/yamamoto-perfumery-review/business/kashiwara/">柏原工場</a><a href="/yamamoto-perfumery-review/business/quality/">品質保証</a>            </div><div><a class="ys-footer-heading" href="/yamamoto-perfumery-review/products/">製品紹介</a>
+      <a href="/yamamoto-perfumery-review/products/natural/">天然精油</a><a href="/yamamoto-perfumery-review/products/organic/">オーガニック精油</a><a href="/yamamoto-perfumery-review/products/fragrance/">香粧品香料</a><a href="/yamamoto-perfumery-review/products/flavor/">食品香料</a><a href="/yamamoto-perfumery-review/products/ceramide/">セラミド</a><a href="/yamamoto-perfumery-review/products/oem/">一般製品・OEM</a>            </div><div><a class="ys-footer-heading" href="/yamamoto-perfumery-review/sustainability/">サステナビリティ</a>
+                  </div><div><a class="ys-footer-heading" href="/yamamoto-perfumery-review/news/">お知らせ</a>
+      <a href="/yamamoto-perfumery-review/news/">お知らせ</a><a href="/yamamoto-perfumery-review/news/category-news/">新着情報</a><a href="/yamamoto-perfumery-review/news/category-column/">社長コラム</a>      <div class="ys-footer-end-links"><a href="/yamamoto-perfumery-review/recruit/">採用情報</a><a href="/yamamoto-perfumery-review/contact/">お問い合わせ</a></div>      </div>            </nav>
+      <nav class="ys-footer-mobile" aria-label="サイトマップ"><a href="/yamamoto-perfumery-review/about/">山本香料について</a><a href="/yamamoto-perfumery-review/business/">事業紹介</a><a href="/yamamoto-perfumery-review/products/">製品紹介</a><a href="/yamamoto-perfumery-review/sustainability/">サステナビリティ</a><a href="/yamamoto-perfumery-review/news/">お知らせ</a><a href="/yamamoto-perfumery-review/news/category-column/">社長コラム</a><a href="/yamamoto-perfumery-review/recruit/">採用情報</a><a href="/yamamoto-perfumery-review/contact/">お問い合わせ</a></nav>
+    </div>
+    <div class="ys-footer-end"><small>© YAMAMOTO PERFUMERY CO., LTD.</small>
+      <nav aria-label="補助リンク"><a href="/yamamoto-perfumery-review/privacy-policy/">個人情報保護方針</a></nav>
+      <a class="ys-footer-top" href="#ys-top"><span class="ys-footer-page">PAGE </span>TOP <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+<dialog class="ys-lightbox" aria-label="拡大写真"><button type="button">閉じる ×</button><img alt=""></dialog>
+<script src="/yamamoto-perfumery-review/sun-engine/assets/js/yamamoto-products.js" defer=""></script>
+<style id="sun-footer-utility-style">
+footer .sun-footer-utility{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:10px 22px;margin-top:24px;font-family:inherit;font-size:13px;font-weight:500;line-height:1.6}footer .sun-footer-utility a{color:inherit!important;opacity:.84!important;text-decoration:none}footer .sun-footer-utility a:hover{opacity:1!important;text-decoration:underline}@media(max-width:768px){footer .sun-footer-utility{justify-content:flex-start}}
+</style>
+
+
+
+</body></html>
