@@ -700,3 +700,24 @@ html:has(.ys-lightbox[open]) { overflow: hidden; }
 @media (max-width:700px) {
   .ys-cards[data-kind="lineup"] .ys-card-label { letter-spacing:.095em; }
 }
+
+/* Customer sitemap navigation. */
+.ys-menu-unavailable { display: block; opacity: .8; }
+.ys-menu-unavailable small { display: inline-block; margin-inline-start: .45em; font-size: .82em; }
+.ys-submenu > .ys-menu-unavailable { border-bottom: 1px solid var(--border); }
+.ys-menu-company, .ys-menu-subsections { display: grid; gap: .35rem; }
+.ys-menu-subsections { margin-inline-start: .85em; }
+.ys-submenu a { display: block; }
+.ys-footer-main .ys-menu-unavailable { color: #5c6b65; font-size: 12px; }
+.ys-footer-desktop > .ys-footer-standalone {
+  grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; gap: 8px 24px;
+}
+.ys-mobile-menu nav details .ys-menu-unavailable { padding: 8px 16px; }
+@media (max-width: 700px) {
+  .ys-footer-mobile > details { min-width: 0; align-self: start; }
+  .ys-footer-mobile > details > summary {
+    cursor: pointer; padding: 11px 6px; border-bottom: 1px solid var(--border);
+    color: var(--text); font-size: 12px; letter-spacing: .09em;
+  }
+  .ys-footer-mobile .ys-menu-unavailable { padding: 9px 6px; }
+}
